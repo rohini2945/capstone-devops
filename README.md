@@ -1,6 +1,6 @@
 # devops-capstone-project
 
-![Build Status](https://github.com/ParthBedekar/devops-capstone-project/actions/workflows/ci-build.yaml/badge.svg)
+![Build Status](https://github.com/rohini2945/capstone-devops/actions/workflows/ci-build.yaml/badge.svg)
 
 A Customer Accounts RESTful microservice built with Python and Flask for the IBM DevOps and Software Engineering capstone project.
 
